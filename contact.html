@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact — bipbip</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="brand"><img src="assets/logo.svg" alt="Logo bipbip" style="height:36px;"></div>
+      <nav class="nav">
+        <a href="index.html">Accueil</a>
+        <a href="about.html">À propos</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <h1>Contactez-nous</h1>
+    <p>Pour toute demande, remplissez le formulaire ci-dessous ou écrivez-nous directement : <a href="mailto:sales@bipbip.example">sales@bipbip.example</a>.</p>
+
+    <form class="contact-form" action="mailto:sales@bipbip.example" method="post" enctype="text/plain">
+      <label>Nom complet <input type="text" name="name" required></label>
+      <label>Email <input type="email" name="email" required></label>
+      <label>Organisation <input type="text" name="org"></label>
+      <label>Message <textarea name="message" rows="6" required></textarea></label>
+      <button class="btn primary" type="submit">Envoyer</button>
+    </form>
+
+    <h2>Adresse</h2>
+    <p>Siège: 12 Rue de la Santé, 75000 Paris, France</p>
+
+  </main>
+  <footer class="site-footer container">
+    <div class="brand">bipbip</div>
+    <p>© 2025 bipbip</p>
+  </footer>
+</body>
+</html>
